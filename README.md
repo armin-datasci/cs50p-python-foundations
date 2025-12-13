@@ -29,11 +29,11 @@ cs50p-python-foundations/
   reflections.md
 
   week0_functions_variables/
-    indoor_voice.py
-    playback_speed.py
-    making_faces.py
+    indoor.py
+    playback.py
+    faces.py
     einstein.py
-    tip_calculator.py
+    tip.py
 
   week1_conditionals/
     deep_thought.py
