@@ -1,117 +1,82 @@
-# Python Programming Foundations (CS50P – Harvard)
-This repository documents my structured Python programming practice through Harvard’s CS50 Introduction to Programming with Python (CS50P).  
+# Python Programming Foundations – CS50P
 
-## Repository Objective
-It demonstrates my programming fundamentals, problem-solving approach, and code quality, forming a key part of my portfolio for MSc programs in Data Science (academic year 2026/27).
+## Overview
 
-## Course Syllabus
-The repository structure follows the official CS50 Introduction to Programming with Python (CS50P) syllabus, covering the following topics:
+This repository documents my practical work and programming exercises completed while studying **CS50's Introduction to Programming with Python (CS50P)**, offered by Harvard University.
 
-0. Functions and Variables
-1. Conditionals
-2. Loops
-3. Exceptions and Error Handling
-4. Unit Testing
-5. Libraries
-6. File I/O
-7. Regular Expressions
-8. Object-Oriented Programming
-9. Final Project (Integrated Application)
+The work focuses on developing a solid foundation in Python programming, problem-solving, code organization, debugging, and software testing.
 
-Each section contains Python scripts implementing problem‑set style exercises aligned with these topics.
+## Course Topics
 
+The repository follows the main structure of the CS50P curriculum:
+
+| Week | Topic |
+|---|---|
+| 0 | Functions and Variables |
+| 1 | Conditionals |
+| 2 | Loops |
+| 3 | Exceptions |
+| 4 | Libraries |
+| 5 | Unit Testing |
+| 6 | File I/O |
+| 7 | Regular Expressions |
+| 8 | Object-Oriented Programming |
+| 9 | Et Cetera |
+
+The repository currently contains exercises covering Weeks 0–8, along with a separate final project. Week 9 (Et Cetera) is not currently represented as a dedicated exercise folder.
 
 ## Repository Structure
+
+```text
 cs50p-python-foundations/
-  .gitignore
-  LICENSE
-  README.md
-  reflections.md
+├── week0_functions_variables/
+├── week1_conditionals/
+├── week2_loops/
+├── week3_exceptions/
+├── week4_libraries/
+├── week5_unit_testing/
+├── week6_file_io/
+├── week7_regular_expressions/
+├── week8_object_oriented_programming/
+├── week9_final_project/
+│   ├── project.py
+│   ├── requirements.txt
+│   └── README.md
+├── reflections.md
+├── LICENSE
+└── README.md
+```
 
-  week0_functions_variables/
-    indoor.py
-    playback.py
-    faces.py
-    einstein.py
-    tip.py
+## Programming Concepts and Practices
 
-  week1_conditionals/
-    deep_thought.py
-    home_federal_savings_bank.py
-    file_extensions.py
-    math_interpreter.py
-    meal_time.py
+The exercises provide practical experience with:
 
-  week2_loops/
-    camel_case.py
-    coke_machine.py
-    just_setting_up_my_twttr.py
-    vanity_plates.py
-    nutrition_facts.py
+- Writing modular functions and organizing program logic.
+- Working with conditional statements, loops, and Python data structures.
+- Handling exceptions and validating user input.
+- Using standard and third-party libraries.
+- Writing unit tests and debugging code.
+- Reading, processing, and writing files.
+- Applying regular expressions for text validation and extraction.
+- Modeling data and behavior through object-oriented programming.
 
-  week3_exceptions/
-    fuel_gauge.py
-    felipe_s_taqueria.py
-    grocery_list.py
-    outdated.py
+## Code Organization
 
-  week4_libraries/
-    emojize.py
-    frank_ian_and_glen_s_letters.py
-    adieu_adieu.py
-    guessing_game.py
-    little_professor.py
-    bitcoin_price_index.py
+Throughout the exercises, emphasis is placed on:
 
-  week5_unit_testing/
-    testing_my_twttr.py
-    back_to_the_bank.py
-    re_requesting_a_vanity_plate.py
-    refueling.py
+- Clear and descriptive naming.
+- Modular and reusable functions.
+- Appropriate error handling.
+- Readable and maintainable code.
+- Consistent formatting and Python conventions.
+- Using `if __name__ == "__main__":` where appropriate.
 
-  week6_file_io/
-    lines_of_code.py
-    pizza_py.py
-    scourgify.py
-    cs50_p_shirt.py
+## Learning Reflections
 
-  week7_regular_expressions/
-    numb3rs.py
-    watch_on_youtube.py
-    working_9_to_5.py
-    regular_um_expressions.py
-    response_validation.py
+The accompanying `reflections.md` file summarizes key lessons and challenges encountered during the learning process, particularly in debugging, function design, testing, and translating problem requirements into working Python programs.
 
-  week8_object_oriented_programming/
-    seasons_of_love.py
-    cookie_jar.py
-    cs50_shirtificate.py
+## Course Reference
 
-  week9_final_project/
-    project.py
-    requirements.txt
-    README.md
-    
-
-## Code Quality Standards
-All code in this repository follows these principles:
-
-- PEP 8–compliant formatting
-- Modular functions with single responsibilities
-- Descriptive variable and function names
-- Explicit error handling where appropriate
-- Entry-point protection using `if __name__ == "__main__":`
-
-Where relevant, brief comments are included to clarify non‑trivial logic.
-
-## Reflections and Learning Outcomes
-A dedicated reflections.md file summarizes key learning outcomes, including:
-
-- Systematic debugging and defensive programming
-- Designing testable and reusable functions
-- Translating abstract requirements into executable logic
-
-These skills directly support downstream data‑science tasks such as data preprocessing, feature engineering, and reproducible analysis pipelines.
-
-## Academic Integrity Statement
-All code in this repository represents my own independent work and is provided strictly for educational and demonstrative purposes.
+**Course:** CS50's Introduction to Programming with Python (CS50P)  
+**Institution:** Harvard University  
+**Official course website:** https://cs50.harvard.edu/python/
